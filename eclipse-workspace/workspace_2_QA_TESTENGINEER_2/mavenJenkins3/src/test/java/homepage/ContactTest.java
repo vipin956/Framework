@@ -16,6 +16,11 @@ public class ContactTest {
 		Reporter.log("hai",true);
 		Reporter.log("hai",true);
 		Reporter.log("hai",true);
+		Reporter.log("hai",true);
+		Reporter.log("hai",true);
+		Reporter.log("hai",true);
+		Reporter.log("hai",true);
+		Reporter.log("hai",true);
 
 	}
 
