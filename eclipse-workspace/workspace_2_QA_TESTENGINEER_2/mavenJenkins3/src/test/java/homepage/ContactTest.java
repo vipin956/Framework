@@ -10,6 +10,12 @@ public class ContactTest {
 		
 		System.out.println("hai");
 		Reporter.log("hai",true);
+		Reporter.log("hai",true);
+		Reporter.log("hai",true);
+		Reporter.log("hai",true);
+		Reporter.log("hai",true);
+		Reporter.log("hai",true);
+		Reporter.log("hai",true);
 
 	}
 
