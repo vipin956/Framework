@@ -10,6 +10,8 @@ public class OrgTest {
 		System.out.println("execute create org test");
 		Reporter.log("hai",true);
 		Reporter.log("hcreateorgTestai",true);
+		Reporter.log("hcreateorgTestai",true);
+		Reporter.log("hcreateorgTestai",true);
 		
 	}
 	
