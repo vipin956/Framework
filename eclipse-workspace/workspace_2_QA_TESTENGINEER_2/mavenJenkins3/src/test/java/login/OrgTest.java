@@ -9,20 +9,7 @@ public class OrgTest {
 	public void createorgTest() {
 		System.out.println("execute create org test");
 		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-
+		Reporter.log("hcreateorgTestai",true);
 		
 	}
 	
@@ -30,11 +17,8 @@ public class OrgTest {
 	
 	public void modifytOrgTest() {
 		System.out.println("execute modify contacttest");
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
-		Reporter.log("hai",true);
+		Reporter.log("modifytOrgTest",true);
+		
 
 	}
 }
