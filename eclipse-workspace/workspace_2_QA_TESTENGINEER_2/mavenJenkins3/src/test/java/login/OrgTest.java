@@ -9,6 +9,9 @@ public class OrgTest {
 	public void createorgTest() {
 		System.out.println("execute create org test");
 		Reporter.log("hai",true);
+		Reporter.log("hai",true);
+		Reporter.log("hai",true);
+		Reporter.log("hai",true);
 		
 	}
 	
